@@ -1,0 +1,20 @@
+name: ServerNavigator
+version: 1.0.0
+main: com.servernavigator.ServerNavigatorPlugin
+description: Highly customizable Compass GUI Minigame / Server Selector for Bukkit, Spigot, and Paper
+author: emi
+
+commands:
+  navigator:
+    description: ServerNavigator main command
+    aliases: [servernavigator, servers, selector, games]
+    usage: /<command> [reload|open|give]
+    permission: servernavigator.use
+
+permissions:
+  servernavigator.use:
+    description: Allows using the navigator item and opening the GUI
+    default: true
+  servernavigator.admin:
+    description: Allows reloading the configuration and opening GUI for other players
+    default: op

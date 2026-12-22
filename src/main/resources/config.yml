@@ -1,0 +1,129 @@
+# ===================================================================
+# ServerNavigator Configuration
+# ===================================================================
+
+# Hotbar Navigation Item Settings
+item:
+  give-on-join: true
+  give-on-respawn: true
+  slot: 4
+  material: "COMPASS"
+  data: 0
+  name: "&b&lGame Selector &7(Right Click)"
+  lore:
+    - "&7Right-click to open"
+    - "&7the server game menu!"
+  prevent-drop: true
+  prevent-move: false
+  glow: false
+
+  open-sound:
+    enabled: true
+    name: "CHEST_OPEN"
+    volume: 0.8
+    pitch: 1.2
+
+# Inventory GUI Settings
+gui:
+  title: "&8» &b&lSelect a Game &8«"
+  size: 36
+
+  filler:
+    enabled: true
+    material: "STAINED_GLASS_PANE"
+    data: 7
+    name: "&7 "
+
+  # Configurable GUI Items
+  items:
+
+    bedwars:
+      slot: 11
+      material: "BED"
+      data: 14
+      amount: 1
+      name: "&c&lBedWars"
+      lore:
+        - "&7Protect your bed and eliminate"
+        - "&7all opponents on islands!"
+        - ""
+        - "&e▸ Click to play BedWars!"
+      glow: true
+      actions:
+        - "[BUNGEE] bedwars"
+      sound: "ORB_PICKUP"
+      close-on-click: true
+
+    tntrun:
+      slot: 13
+      material: "TNT"
+      data: 0
+      amount: 1
+      name: "&c&lTNT Run"
+      lore:
+        - "&7Run across disappearing blocks"
+        - "&7and avoid falling into the void!"
+        - ""
+        - "&e▸ Click to play TNT Run!"
+      glow: true
+      actions:
+        - "[BUNGEE] tntrun"
+      sound: "ORB_PICKUP"
+      close-on-click: true
+
+    survival:
+      slot: 15
+      material: "GRASS"
+      data: 0
+      amount: 1
+      name: "&2&lSurvival"
+      lore:
+        - "&7Explore, build, mine and survive"
+        - "&7in an exciting multiplayer world!"
+        - ""
+        - "&e▸ Click to play Survival!"
+      glow: false
+      actions:
+        - "[BUNGEE] survival"
+      sound: "ORB_PICKUP"
+      close-on-click: true
+
+    creative:
+      slot: 22
+      material: "DIAMOND_BLOCK"
+      data: 0
+      amount: 1
+      name: "&b&lCreative"
+      lore:
+        - "&7Build anything you can imagine"
+        - "&7with unlimited resources!"
+        - ""
+        - "&e▸ Click to play Creative!"
+      glow: true
+      actions:
+        - "[BUNGEE] creative"
+      sound: "ORB_PICKUP"
+      close-on-click: true
+
+    close_button:
+      slot: 31
+      material: "BARRIER"
+      data: 0
+      amount: 1
+      name: "&c&lClose Menu"
+      lore:
+        - "&7Click to close this window."
+      glow: false
+      actions:
+        - "[MESSAGE] &cMenu closed."
+      sound: "UI_BUTTON_CLICK"
+      close-on-click: true
+
+# Messages
+messages:
+  prefix: "&r"
+  reloaded: "&aConfiguration reloaded successfully!"
+  no-permission: "&cYou do not have permission to use this command."
+  given-item: "&aYou have received the &bGame Selector&a!"
+  only-player: "&cThis command can only be executed by a player."
+  usage: "&eUsage: &f/navigator [reload|open]"
