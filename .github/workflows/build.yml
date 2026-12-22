@@ -12,7 +12,8 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        run: |
+          git clone --depth=1 --branch main https://github.com/${{ github.repository }}.git .
 
       - name: Set up JDK 8
         uses: actions/setup-java@v4
