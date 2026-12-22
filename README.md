@@ -1,3 +1,5 @@
+Download From Modrinth: https://modrinth.com/plugin/servernavigator
+
 # 🧭 ServerNavigator
 
 **ServerNavigator** is a lightweight, highly customizable and compatible Minecraft plugin that gives players a compass-based GUI menu to switch servers or minigames using `/navigator` or right-clicking the selector item.
