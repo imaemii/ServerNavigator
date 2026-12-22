@@ -33,7 +33,7 @@ public class NavigatorListener implements Listener {
     public void onPlayerRespawn(PlayerRespawnEvent event) {
         if (plugin.getNavigatorConfig().isItemGiveOnRespawn()) {
             final Player player = event.getPlayer();
-            plugin.getServer().getScheduler().runTaskLater(plugin, () -> {
+            runLaterForPlayer(player, () -> {
                 if (player.isOnline()) {
                     plugin.getNavigatorManager().giveItem(player);
                 }
@@ -103,6 +103,18 @@ public class NavigatorListener implements Listener {
         // Prevent compass from dropping upon death if item is given on join/respawn or prevent drop
         if (plugin.getNavigatorConfig().isItemPreventDrop()) {
             event.getDrops().removeIf(item -> plugin.getNavigatorManager().isNavigatorItem(item));
+        }
+    }
+
+    private void runLaterForPlayer(Player player, Runnable task, long delayTicks) {
+        try {
+            Object entityScheduler = player.getClass().getMethod("getScheduler").invoke(player);
+            java.util.function.Consumer<Object> consumer = scheduledTask -> task.run();
+            entityScheduler.getClass()
+                    .getMethod("runDelayed", org.bukkit.plugin.Plugin.class, java.util.function.Consumer.class, Runnable.class, long.class)
+                    .invoke(entityScheduler, plugin, consumer, null, delayTicks);
+        } catch (Throwable ignored) {
+            plugin.getServer().getScheduler().runTaskLater(plugin, task, delayTicks);
         }
     }
 }

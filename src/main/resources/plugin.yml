@@ -3,6 +3,7 @@ version: 1.0.0
 main: com.servernavigator.ServerNavigatorPlugin
 description: Highly customizable Compass GUI Minigame / Server Selector for Bukkit, Spigot, and Paper
 author: emi
+folia-supported: true
 
 commands:
   navigator:

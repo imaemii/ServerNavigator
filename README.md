@@ -13,7 +13,7 @@
 - 🔐 **Per-Item Permissions** — Restrict individual menu items by permission and optionally hide them from players without access.
 - ⏱️ **Click Cooldown** — Configurable GUI click cooldown (`click-cooldown-ms`) to prevent spam.
 - 💬 **Customizable Messages & Sounds** — Colors (`&`), multiline lores, enchantment glow, and click/open sounds via `config.yml`.
-- 🧩 **Highly Compatible** — Works with Bukkit, Spigot, Paper, and more.
+- 🧩 **Highly Compatible** — Works with Bukkit, Spigot, Paper, Folia, and more.
 
 ---
 
